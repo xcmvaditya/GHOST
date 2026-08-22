@@ -44,3 +44,55 @@
 ---
 
 ## 📸 Screenshot
+
+
+
+---
+
+## 🚀 Installation
+
+### Termux (Android)
+
+```bash
+# Update & upgrade
+pkg update && pkg upgrade -y
+
+# Install Python
+pkg install python -y
+
+# Install requests
+pip install requests
+
+# Clone repository
+git clone https://github.com/xcmvaditya/GHOST.git
+
+# Navigate to folder
+cd GHOST
+
+# Make executable
+chmod 777 ghost_gmail.py
+
+# Run the tool
+python ghost_gmail.py
+
+
+
+
+
+LINUX MACOS
+
+
+# Install Python3
+sudo apt install python3 python3-pip -y
+
+# Install requests
+pip3 install requests
+
+# Clone repository
+git clone https://github.com/xcmvaditya/GHOST.git
+
+# Navigate to folder
+cd GHOST
+
+# Run the tool
+python3 ghost_gmail.py
